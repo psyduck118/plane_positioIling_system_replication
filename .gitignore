@@ -1,0 +1,19 @@
+# 本地临时文件
+/tmp/
+
+# Keil MDK 构建输出和个人窗口设置
+/Software/OPS-9_v1_test/MDK-ARM/OPS-9_v1_test/
+/Software/OPS-9_v1_test/MDK-ARM/*.lst
+/Software/OPS-9_v1_test/MDK-ARM/*.log
+/Software/OPS-9_v1_test/MDK-ARM/*.uvguix.*
+
+# VS Code 本机路径设置和 IntelliSense 缓存
+/Software/OPS-9_v1_test/.vscode/settings.json
+**/.vscode/ipch/
+
+# SolidWorks 锁文件和 Windows 文件夹元数据
+~$*.[sS][lL][dD][aA][sS][mM]
+~$*.[sS][lL][dD][pP][rR][tT]
+~$*.[sS][lL][dD][dD][rR][wW]
+Thumbs.db
+Desktop.ini
