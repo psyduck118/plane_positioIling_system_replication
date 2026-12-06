@@ -1,0 +1,14 @@
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/croutine.c
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/FreeRTOS.h
+ops-9_v1_test\croutine.o: D:\keilMDK\keil\ARM\ARMCC\Bin\..\include\stddef.h
+ops-9_v1_test\croutine.o: D:\keilMDK\keil\ARM\ARMCC\Bin\..\include\stdint.h
+ops-9_v1_test\croutine.o: ../Core/Inc/FreeRTOSConfig.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/projdefs.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/portable.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/deprecated_definitions.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/portable/RVDS/ARM_CM4F/portmacro.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/mpu_wrappers.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/task.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/croutine.h
+ops-9_v1_test\croutine.o: ../Middlewares/Third_Party/FreeRTOS/Source/include/list.h

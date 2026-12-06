@@ -1,0 +1,12 @@
+#ifndef OPS9_TEST_MODE_H
+#define OPS9_TEST_MODE_H
+
+#define OPS9_TEST_BSP_DIAGNOSTICS      0
+#define OPS9_TEST_ENCODER_CALIBRATION  1
+#define OPS9_TEST_IMU_ATTITUDE         2
+#define OPS9_TEST_IMU_RAW              3
+#define OPS9_TEST_PLANAR_POSE          4
+
+#define OPS9_TEST_MODE OPS9_TEST_PLANAR_POSE
+
+#endif
