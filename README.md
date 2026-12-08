@@ -10,23 +10,23 @@
 
 #### 1.实物图
 
-<img src="./image_of_markdown/复刻编码论实物图 (1).jpg" style="zoom:10%;"/>
+<img src="./image_of_markdown/复刻编码论实物图 (1).jpg" style="zoom:5%;"/>
 
-<img src="./image_of_markdown/复刻编码论实物图 (2).jpg" alt="复刻编码论实物图 (2)" style="zoom:10%;" />
+<img src="./image_of_markdown/复刻编码论实物图 (2).jpg" alt="复刻编码论实物图 (2)" style="zoom:5%;" />
 
-<img src="./image_of_markdown/复刻编码论实物图 (3).jpg" alt="复刻编码论实物图 (3)" style="zoom:10%;" />
+<img src="./image_of_markdown/复刻编码论实物图 (3).jpg" alt="复刻编码论实物图 (3)" style="zoom:5%;" />
 
-<img src="./image_of_markdown/复刻编码论实物图 (4).jpg" alt="复刻编码论实物图 (4)" style="zoom:10%;" />
+<img src="./image_of_markdown/复刻编码论实物图 (4).jpg" alt="复刻编码论实物图 (4)" style="zoom:5%;" />
 
 #### 2.Solidwork模型
 
-<img src="./image_of_markdown/Solidwork模型 (3).png" style="zoom:50%;" />
+<img src="./image_of_markdown/Solidwork模型 (3).png" style="zoom:30%;" />
 
-<img src="./image_of_markdown/Solidwork模型 (1).png" style="zoom:50%;" />
+<img src="./image_of_markdown/Solidwork模型 (1).png" style="zoom:30%;" />
 
-<img src="./image_of_markdown/Solidwork模型 (2).png" alt="Solidwork模型 (2)" style="zoom:50%;" />
+<img src="./image_of_markdown/Solidwork模型 (2).png" alt="Solidwork模型 (2)" style="zoom:30%;" />
 
-<img src="./image_of_markdown/Solidwork模型 (4).png" alt="Solidwork模型 (4)" style="zoom:50%;" />
+<img src="./image_of_markdown/Solidwork模型 (4).png" alt="Solidwork模型 (4)" style="zoom:30%;" />
 
 #### 3.硬件电路
 
